@@ -147,3 +147,13 @@ add_executable(task9_2 Lab8/Task9-2/Vehicle.cpp Lab8/Task9-2/Vehicle.h
         Lab8/Task9-2/Rocket.h
         Lab8/Task9-2/main.cpp)
 target_link_directories(task9_2 PRIVATE Lab8/Task9-2)
+
+add_executable(task9_3 Lab8/Task9-3/Vehicle.cpp Lab8/Task9-3/Vehicle.h
+        Lab8/Task9-3/Bike.cpp
+        Lab8/Task9-3/Bike.h
+        Lab8/Task9-3/Car.cpp
+        Lab8/Task9-3/Car.h
+        Lab8/Task9-3/Plane.cpp
+        Lab8/Task9-3/Plane.h
+        Lab8/Task9-3/main.cpp)
+target_include_directories(task9_3 PRIVATE Lab8/Task9-3)
